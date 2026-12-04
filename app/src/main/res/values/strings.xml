@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">句伴</string>
+    <string name="accessibility_settings">打开无障碍设置</string>
+    <string name="accessibility_connected">无障碍已连接</string>
+    <string name="accessibility_disconnected">无障碍已开启，服务尚未连接。如果悬浮球没有出现，请到无障碍设置里重新开启句伴。</string>
+    <string name="accessibility_disabled">无障碍未开启。请打开无障碍设置，启用句伴。</string>
+    <string name="capture_secure">当前页面禁止截图，句伴无法读取这次聊天画面。</string>
+    <string name="capture_blank">截图是黑屏，无法读取聊天画面。当前页面可能限制截图。</string>
+    <string name="chat_reply_copied">已复制这条回复，请回到聊天输入框粘贴。</string>
+    <string name="deepseek_key">DeepSeek API Key</string>
+    <string name="save_key">保存 Key</string>
+    <string name="manage_memory">记忆库</string>
+    <string name="usage_guide">使用引导</string>
+    <string name="bubble_description">句伴悬浮球，可拖动，长按隐藏</string>
+    <string name="show_bubble">打开悬浮球</string>
+    <string name="bubble_is_open">悬浮球已开启</string>
+    <string name="bubble_is_hidden">悬浮球已隐藏</string>
+    <string name="bubble_connection_status">%1$s · %2$s</string>
+    <string name="key_placeholder">输入 DeepSeek API Key</string>
+    <string name="draft_actions">输入框里有草稿</string>
+    <string name="rewrite_draft">改写我的草稿</string>
+    <string name="generate_reply">生成聊天回复</string>
+    <string name="acc_desc">点悬浮球后识别当前聊天画面。截图只在本机识别，相关文字会交给 DeepSeek 生成候选；点选候选会尝试填入输入框，填不进去时自动复制。</string>
+    <color name="companion_icon_background">#DCD7FF</color>
+</resources>

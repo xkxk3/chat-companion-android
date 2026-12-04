@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="home_background">#1B1723</color>
+    <color name="home_surface">#252032</color>
+    <color name="home_border">#453A54</color>
+    <color name="home_text">#F5ECFF</color>
+    <color name="home_muted">#C4B4D4</color>
+    <color name="home_primary">#D7BEFF</color>
+    <color name="home_on_primary">#2C1944</color>
+    <color name="home_secondary">#372A49</color>
+    <bool name="home_light_system_bars">false</bool>
+</resources>
