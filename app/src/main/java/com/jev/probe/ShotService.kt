@@ -597,7 +597,7 @@ class ShotService : AccessibilityService() {
             .addOnFailureListener { e ->
                 Log.w("ChatCapture", "OCR failed: ${e.javaClass.simpleName}")
                 if (revision == panelRevision && !panelDismissed) {
-                    if (starter) startConversation(null) else fail("文字识别失败，请重新点兔子。")
+                    if (starter) startConversation(null) else fail("文字识别失败，请重新点悬浮球。")
                 }
             }
             .addOnCompleteListener { bitmap.recycle() }
@@ -612,7 +612,7 @@ class ShotService : AccessibilityService() {
             (previous.name != null && (previous.title.isBlank() || turn.title.isBlank()) &&
                 previous.frame.sharesRecentMessage(turn.frame))
         if (previous != null && (!sameTitle || previous.frame.group != frame.group)) {
-            fail("聊天标题已变，请在当前聊天重新点兔子。")
+            fail("聊天标题已变，请在当前聊天重新点悬浮球。")
             return
         }
         val match = if (turn.supportsMemory) {

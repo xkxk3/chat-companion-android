@@ -296,7 +296,7 @@ class MainActivity : AppCompatActivity() {
         var keyInput: EditText? = null
         when (step) {
             0 -> builder.setTitle("欢迎使用句伴")
-                .setMessage("句伴是一个悬浮聊天助手。你打开任意聊天，点悬浮球，它读完当前画面后给你三条回复草稿；发不发、发哪条由你决定。\n\n截图只在本机识别。只有你点「生成」时，相关文字才会发给 DeepSeek。")
+                .setMessage("句伴是一个悬浮聊天助手。你打开任意聊天，点悬浮球，再点「读取聊天画面」，它读完当前画面后给你三条回复草稿；发不发、发哪条由你决定。\n\n截图只在本机识别。只有你点「读取聊天画面」或「生成」时，相关文字才会发给 DeepSeek。")
                 .setPositiveButton("开始设置", null)
                 .setNegativeButton(if (firstRun) "稍后再说" else "关闭", null)
             1 -> {
@@ -339,13 +339,13 @@ class MainActivity : AppCompatActivity() {
             3 -> {
                 val connected = ShotService.instance != null
                 builder.setTitle("3 / 3 · 打开悬浮球")
-                    .setMessage(if (connected) "悬浮球会停在其他应用上层。回到任意聊天，点它就能读取当前画面；拖动可换位置，长按可隐藏。"
+                    .setMessage(if (connected) "悬浮球会停在其他应用上层。回到任意聊天，点它打开面板，再点「读取聊天画面」；拖动可换位置，长按可隐藏。"
                         else "还没有连接无障碍服务。先在系统设置里开启句伴，再回来打开悬浮球。")
                     .setPositiveButton(if (connected) "打开悬浮球" else "去开启", null)
                     .setNegativeButton(if (firstRun) "完成" else "关闭", null)
             }
             else -> builder.setTitle("开始使用")
-                .setMessage("1. 打开任意聊天对话\n2. 点悬浮球，等它读完当前画面\n3. 选一条草稿，点一下会尝试填入输入框；填不进去会自动复制\n\n没有聊天画面时，也可以在句伴主页用「粘贴消息」生成。\n\n隐私：截图只在本机识别；只有点生成时，相关文字才会发给 DeepSeek。记忆和 Key 都只存在本机。")
+                .setMessage("1. 打开任意聊天对话\n2. 点悬浮球，再点「读取聊天画面」，等它读完当前画面\n3. 选一条草稿，点一下会尝试填入输入框；填不进去会自动复制\n\n没有聊天画面时，也可以在句伴主页用「粘贴消息」生成。\n\n隐私：截图只在本机识别；只有点「读取聊天画面」或「生成」时，相关文字才会发给 DeepSeek。记忆和 Key 都只存在本机。")
                 .setPositiveButton("完成", null)
                 .setNegativeButton("再看一遍", null)
         }
